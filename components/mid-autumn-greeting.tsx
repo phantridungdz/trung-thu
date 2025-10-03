@@ -41,14 +41,14 @@ export default function MidAutumnGreeting() {
         </div>
       </div>
 
-      <main className="container mx-auto px-4 py-12 md:py-20 relative z-10">
+      <main className="container mx-auto px-4 py-6 md:py-20 relative z-10">
         {/* Main greeting section */}
         <div className="text-center ">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary animate-fade-in text-balance">
             Chúc Mừng Trung Thu
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-4">🏮 Tết Trung Thu An Khang Thịnh Vượng 🏮</p>
-          <div className="mt-16 text-center max-w-2xl mx-auto">
+          <div className="text-center max-w-2xl mx-auto">
             <p className="text-lg md:text-xl text-foreground leading-relaxed text-pretty">
               Chúc bạn một mùa Trung Thu tràn ngập niềm vui, hạnh phúc bên gia đình và người thân yêu. Nguyện trăng rằm
               soi sáng con đường thành công và may mắn đến với bạn! 🌕✨
@@ -57,7 +57,7 @@ export default function MidAutumnGreeting() {
         </div>
 
         {/* Lion dance and hearts section */}
-        <div className="flex flex-col items-center justify-center gap-2 mb-16">
+        <div className="flex flex-col items-center justify-center gap-2 mb-8">
           {/* Lion dance */}
 
 
@@ -65,24 +65,28 @@ export default function MidAutumnGreeting() {
           <div className="flex flex-col gap-8">
             <HeartWithText text="Đăng Quỳnh" delay={0.3} />
           </div>
-          <div className="animate-float  absolute top-190 md:-bottom-16">
+          {/* <div className="animate-float  absolute top-190 md:-bottom-16">
             <LionDance />
+          </div> */}
+          <div className="grid grid-cols-4 gap-4 ">
+
+            <Lantern color="bg-red-500" delay={0} />
+
+
+            <Lantern color="bg-yellow-500" delay={0} />
+
+
+            <Lantern color="bg-green-500" delay={0} />
+
+
+            <Lantern color="bg-blue-500" delay={0} />
           </div>
+
+
         </div>
 
         {/* Decorative lanterns */}
-        <div className="absolute bottom-[170px] right-[530px]">
-          <Lantern color="bg-red-500" delay={0} />
-        </div>
-        <div className="absolute top-[400px] right-[470px]">
-          <Lantern color="bg-yellow-500" delay={0} />
-        </div>
-        <div className="absolute top-[400px] left-[520px]">
-          <Lantern color="bg-green-500" delay={0} />
-        </div>
-        <div className="absolute top-[700px] left-[570px]">
-          <Lantern color="bg-blue-500" delay={3.2} />
-        </div>
+
 
         {/* Greeting message */}
 
